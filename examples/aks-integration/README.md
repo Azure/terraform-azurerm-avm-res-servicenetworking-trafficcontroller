@@ -40,7 +40,7 @@ provider "azurerm" {
 ## Region selection — AG4C is available in limited regions
 module "regions" {
   source  = "Azure/avm-utl-regions/azurerm"
-  version = "0.13.2"
+  version = "0.15.0"
 
   location         = var.location
   enable_telemetry = var.enable_telemetry
@@ -225,7 +225,7 @@ resource "azapi_resource" "role_aks_network_contributor" {
 # -----------------------------------------------------------------------------
 module "aks" {
   source  = "Azure/avm-res-containerservice-managedcluster/azurerm"
-  version = "0.9.0"
+  version = "0.11.0"
 
   location  = local.selected_region
   name      = module.naming.kubernetes_cluster.name_unique
@@ -438,7 +438,7 @@ Version:
 
 Source: Azure/avm-res-containerservice-managedcluster/azurerm
 
-Version: 0.9.0
+Version: 0.11.0
 
 ### <a name="module_naming"></a> [naming](#module\_naming)
 
@@ -450,7 +450,7 @@ Version: 0.3.0
 
 Source: Azure/avm-utl-regions/azurerm
 
-Version: 0.13.2
+Version: 0.15.0
 
 <!-- markdownlint-disable-next-line MD041 -->
 ## Data Collection
